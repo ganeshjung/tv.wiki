@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 ### What is Charting Library
 Downloadable charting library with an open data API. This is a standalone solution that you download,
 host on your servers, connect your own data & use in your site/app for free. All you have to do is
@@ -18,6 +17,3 @@ If you want to customize your charts, then you may go further.
 
 ### Best Practices
 Reading [[this article|Best-Practices]] will prevent you from making the most common mistakes and **save your time**.
-=======
-Welcome to the tv wiki!
->>>>>>> 80ccfb1e06f08781433e357669f5ed85a1adda39
